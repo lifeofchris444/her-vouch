@@ -9,7 +9,7 @@ export function Hero() {
   return (
     <section
       ref={sectionRef}
-      className="relative flex items-center justify-center overflow-hidden pt-4 pb-4 sm:pt-6 sm:pb-6 px-4"
+      className="relative flex items-center justify-center overflow-hidden pt-6 pb-4 sm:pt-8 sm:pb-6 px-4"
     >
       {/* Subtle background shapes with gentle floating animation */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -26,7 +26,7 @@ export function Hero() {
           }`}
         >
           The{" "}
-          <span className="text-[#860035] font-semibold">Kohl&apos;s</span>{" "}
+          <span className="text-[#000000] font-semibold">Alo</span>{" "}
           Method That&apos;s Changing Everything
         </h1>
 
@@ -36,7 +36,7 @@ export function Hero() {
             isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
           }`}
         >
-          Discover how people are saving on clothing, home essentials, accessories, and everyday items.
+          Discover how people are saving on activewear, athleisure, accessories, and everyday essentials.
         </p>
 
         {/* CTA Button */}
@@ -46,10 +46,10 @@ export function Hero() {
           }`}
         >
           <a
-            href="https://trksy.org/aff_c?offer_id=4177&aff_id=26188"
+            href="https://trksy.org/aff_c?offer_id=3674&aff_id=26188"
             target="_blank"
             rel="noopener noreferrer"
-            className="touch-button group inline-flex items-center gap-3 bg-[#860035] text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-[#6d002b] transition-all duration-300 hover:shadow-xl hover:shadow-[#860035]/20 hover:-translate-y-0.5"
+            className="touch-button group inline-flex items-center gap-3 bg-[#000000] text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-[#1a1a1a] transition-all duration-300 hover:shadow-xl hover:shadow-black/20 hover:-translate-y-0.5"
           >
             APPLY NOW
             <ArrowRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />

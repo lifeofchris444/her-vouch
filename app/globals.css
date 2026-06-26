@@ -37,7 +37,7 @@
   --sidebar-accent-foreground: oklch(0.205 0 0);
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.55 0.18 240);
-  --kohls-burgundy: #860035;
+  --nordstrom-black: #000000;
 }
 
 .dark {
@@ -388,24 +388,24 @@
     transform: scale(1.1);
   }
   
-  .group:active .group-hover\:bg-\[\#860035\] {
-    background-color: #860035;
+  .group:active .group-hover\:bg-\[\#000000\] {
+    background-color: #000000;
   }
   
-  .group:active .group-hover\:bg-\[\#860035\]\/10 {
-    background-color: rgba(134, 0, 53, 0.1);
+  .group:active .group-hover\:bg-\[\#000000\]\/10 {
+    background-color: rgba(0, 0, 0, 0.1);
   }
   
   .group:active .group-hover\:text-white {
     color: white;
   }
   
-  .group:active .group-hover\:text-\[\#860035\] {
-    color: #860035;
+  .group:active .group-hover\:text-\[\#000000\] {
+    color: #000000;
   }
   
-  .group:active .group-hover\:border-\[\#860035\]\/40 {
-    border-color: rgba(134, 0, 53, 0.4);
+  .group:active .group-hover\:border-\[\#000000\]\/40 {
+    border-color: rgba(0, 0, 0, 0.4);
   }
 }
 

@@ -10,8 +10,8 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-  title: "Kohl's Method",
-  description: "Discover how people are unlocking up to $500 in Kohl's rewards. Complete simple steps and claim your gift card today.",
+  title: "Alo Method",
+  description: "Discover how people are unlocking up to $500 in Alo rewards. Complete simple steps and claim your gift card today.",
   generator: "v0.app",
   icons: {
     icon: [
@@ -25,26 +25,26 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    title: "Kohl's Method",
-    description: "Unlock up to $500 in Kohl's rewards with a simple process.",
-    siteName: "Kohl's Method",
+    title: "Alo Method",
+    description: "Unlock up to $500 in Alo rewards with a simple process.",
+    siteName: "Alo Method",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Kohl's Rewards",
+        alt: "Alo Rewards",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kohl's Method",
-    description: "Unlock up to $500 in Kohl's rewards with a simple process.",
+    title: "Alo Method",
+    description: "Unlock up to $500 in Alo rewards with a simple process.",
     images: ["/og-image.jpg"],
   },
   other: {
-    "apple-mobile-web-app-title": "Kohl's Method",
+    "apple-mobile-web-app-title": "Alo Method",
   },
 }
 

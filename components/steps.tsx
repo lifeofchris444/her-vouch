@@ -60,7 +60,7 @@ export function Steps() {
             {steps.map((step, index) => (
               <div
                 key={index}
-                className={`group bg-card border border-border/60 rounded-2xl p-4 hover:border-[#860035]/30 transition-all duration-300 hover:shadow-lg hover:shadow-black/5 hover:-translate-y-1 touch-card ${
+                className={`group bg-card border border-border/60 rounded-2xl p-4 hover:border-[#000000]/30 transition-all duration-300 hover:shadow-lg hover:shadow-black/5 hover:-translate-y-1 touch-card ${
                   sectionVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
                 }`}
                 style={{
@@ -72,7 +72,7 @@ export function Steps() {
                 <div className="flex items-start gap-4">
                   {/* Step number */}
                   <div
-                    className={`flex-shrink-0 w-8 h-8 bg-[#860035] text-white rounded-full flex items-center justify-center text-sm font-semibold transition-all duration-500 ${
+                    className={`flex-shrink-0 w-8 h-8 bg-[#000000] text-white rounded-full flex items-center justify-center text-sm font-semibold transition-all duration-500 ${
                       sectionVisible ? "scale-100" : "scale-0"
                     }`}
                     style={{
@@ -83,8 +83,8 @@ export function Steps() {
                   </div>
                   
                   <div className="flex-1 min-w-0">
-                    <div className="touch-icon w-12 h-12 bg-muted rounded-xl flex items-center justify-center mb-3 group-hover:bg-[#860035]/10 transition-colors duration-300">
-                      <step.icon className="w-6 h-6 text-foreground/70 group-hover:text-[#860035] transition-colors duration-300" strokeWidth={1.5} />
+                    <div className="touch-icon w-12 h-12 bg-muted rounded-xl flex items-center justify-center mb-3 group-hover:bg-[#000000]/10 transition-colors duration-300">
+                      <step.icon className="w-6 h-6 text-foreground/70 group-hover:text-[#000000] transition-colors duration-300" strokeWidth={1.5} />
                     </div>
                     
                     <h3 className="font-semibold text-foreground mb-1.5">{step.title}</h3>

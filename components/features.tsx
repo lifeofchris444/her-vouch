@@ -1,36 +1,36 @@
 "use client";
 
-import { Shirt, Home, ShoppingBag, Sparkles } from "lucide-react";
+import { Shirt, ShoppingBag, Sparkles, Heart } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 
 const features = [
   {
     icon: Shirt,
     secondaryIcon: ShoppingBag,
-    title: "Clothing & Apparel",
+    title: "Premium Activewear",
     description:
-      "Shop everyday outfits, seasonal styles, and essentials.",
-  },
-  {
-    icon: Home,
-    secondaryIcon: Sparkles,
-    title: "Home & Living",
-    description:
-      "Upgrade your home with decor, bedding, and household items.",
+      "Shop leggings, tops, hoodies, and performance wear.",
   },
   {
     icon: ShoppingBag,
-    secondaryIcon: Shirt,
-    title: "Accessories & Beauty",
+    secondaryIcon: Heart,
+    title: "Athleisure Sets",
     description:
-      "Browse bags, accessories, and personal care products.",
+      "Discover matching sets and everyday essentials.",
   },
   {
     icon: Sparkles,
-    secondaryIcon: Home,
-    title: "Everyday Essentials",
+    secondaryIcon: Heart,
+    title: "Accessories & Gear",
     description:
-      "Find everything you need for your home and lifestyle.",
+      "Browse yoga mats, bags, and lifestyle accessories.",
+  },
+  {
+    icon: Heart,
+    secondaryIcon: Shirt,
+    title: "Everyday Comfort",
+    description:
+      "Upgrade your wardrobe with elevated basics.",
   },
 ];
 
@@ -45,7 +45,7 @@ export function Features() {
             sectionVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
           }`}
         >
-          <span className="text-sm font-semibold text-[#860035] uppercase tracking-widest">
+          <span className="text-sm font-semibold text-[#000000] uppercase tracking-widest">
             Unlock Rewards
           </span>
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold text-foreground mt-3 max-w-2xl mx-auto text-balance">
@@ -57,7 +57,7 @@ export function Features() {
           {features.map((feature, index) => (
             <div
               key={index}
-              className={`group relative bg-background border border-border/60 rounded-3xl overflow-hidden hover:border-[#860035]/40 transition-all duration-500 hover:shadow-2xl hover:shadow-black/10 touch-card ${
+              className={`group relative bg-background border border-border/60 rounded-3xl overflow-hidden hover:border-[#000000]/40 transition-all duration-500 hover:shadow-2xl hover:shadow-black/10 touch-card ${
                 sectionVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
               }`}
               style={{
@@ -67,35 +67,35 @@ export function Features() {
               }}
             >
               {/* Icon composition area - consistent soft gray tint for all cards */}
-              <div className="relative h-44 bg-[#860035]/[0.04] overflow-hidden">
+              <div className="relative h-44 bg-[#000000]/[0.04] overflow-hidden">
                 {/* Main icon with subtle float */}
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
-                  <div className="w-20 h-20 bg-background border border-[#860035]/20 rounded-2xl flex items-center justify-center shadow-lg group-hover:scale-110 group-hover:border-[#860035]/40 transition-all duration-500 animate-float-slow">
-                    <feature.icon className="w-10 h-10 text-[#860035]" strokeWidth={1.5} />
+                  <div className="w-20 h-20 bg-background border border-[#000000]/20 rounded-2xl flex items-center justify-center shadow-lg group-hover:scale-110 group-hover:border-[#000000]/40 transition-all duration-500 animate-float-slow">
+                    <feature.icon className="w-10 h-10 text-[#000000]" strokeWidth={1.5} />
                   </div>
                 </div>
                 
-                {/* Secondary decorative icons with floating - all burgundy */}
+                {/* Secondary decorative icons with floating - all black */}
                 <div className="absolute top-6 right-8 animate-float" style={{ animationDelay: "0.5s" }}>
-                  <div className="w-10 h-10 bg-[#860035]/10 rounded-xl flex items-center justify-center rotate-12">
-                    <feature.secondaryIcon className="w-5 h-5 text-[#860035]" strokeWidth={1.5} />
+                  <div className="w-10 h-10 bg-[#000000]/10 rounded-xl flex items-center justify-center rotate-12">
+                    <feature.secondaryIcon className="w-5 h-5 text-[#000000]" strokeWidth={1.5} />
                   </div>
                 </div>
                 <div className="absolute bottom-6 left-8 animate-float" style={{ animationDelay: "1s" }}>
-                  <div className="w-8 h-8 bg-[#860035]/10 rounded-lg flex items-center justify-center -rotate-6">
-                    <Sparkles className="w-4 h-4 text-[#860035]" strokeWidth={1.5} />
+                  <div className="w-8 h-8 bg-[#000000]/10 rounded-lg flex items-center justify-center -rotate-6">
+                    <Sparkles className="w-4 h-4 text-[#000000]" strokeWidth={1.5} />
                   </div>
                 </div>
                 
                 {/* Decorative circles - subtle gray tint */}
-                <div className="absolute -bottom-8 -right-8 w-32 h-32 bg-[#860035]/[0.06] rounded-full" />
-                <div className="absolute -top-4 -left-4 w-24 h-24 bg-[#860035]/[0.04] rounded-full" />
+                <div className="absolute -bottom-8 -right-8 w-32 h-32 bg-[#000000]/[0.06] rounded-full" />
+                <div className="absolute -top-4 -left-4 w-24 h-24 bg-[#000000]/[0.04] rounded-full" />
               </div>
 
               {/* Content */}
               <div className="relative p-5 sm:p-7 pt-7 sm:pt-9">
-                <div className="w-14 h-14 bg-[#860035]/10 border border-[#860035]/20 rounded-2xl flex items-center justify-center mb-5 -mt-14 relative z-10 shadow-lg group-hover:bg-[#860035] group-hover:border-[#860035] transition-all duration-300">
-                  <feature.icon className="w-7 h-7 text-[#860035] group-hover:text-white transition-colors duration-300" strokeWidth={1.5} />
+                <div className="w-14 h-14 bg-[#000000]/10 border border-[#000000]/20 rounded-2xl flex items-center justify-center mb-5 -mt-14 relative z-10 shadow-lg group-hover:bg-[#000000] group-hover:border-[#000000] transition-all duration-300">
+                  <feature.icon className="w-7 h-7 text-[#000000] group-hover:text-white transition-colors duration-300" strokeWidth={1.5} />
                 </div>
 
                 <h3 className="text-xl sm:text-2xl font-semibold text-foreground mb-2">
