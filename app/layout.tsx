@@ -13,7 +13,7 @@ const SITE_URL = "https://www.alodiscounts.com"
 const SITE_NAME = "Alo Discounts"
 const TITLE = "The Alo Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden discount codes on leggings, layers, yoga gear, and wellness picks. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Discover how shoppers are unlocking hidden discount codes on Black Friday sweatpants, cozy layers, and Christmas gifts this holiday season. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -25,11 +25,14 @@ export const metadata: Metadata = {
     "Alo Yoga promo code",
     "Alo Yoga discounts",
     "Alo Yoga deals",
-    "Alo rewards program",
-    "leggings and sets deals",
-    "tops and layers deals",
-    "yoga mats and accessories deals",
-    "wellness and skincare deals",
+    "Alo Black Friday deals",
+    "Alo Black Friday sale",
+    "Alo Christmas gifts",
+    "Alo holiday sale",
+    "Black Friday sweatpants deals",
+    "cozy winter layers deals",
+    "yoga gift sets",
+    "stocking stuffers and wellness gifts",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
@@ -61,7 +64,7 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1024,
         height: 1024,
-        alt: "A folded black legging and sports bra set, a cream hoodie with a sand zip jacket, a rolled bone yoga mat with a canvas tote and headband, and a frosted moisturizer jar with a facial mist bottle floating on a charcoal background",
+        alt: "Black leggings and a cream hoodie beside a rolled yoga mat and red-ribboned gift boxes with pine sprigs and warm string lights on a charcoal background",
       },
     ],
   },
@@ -70,6 +73,14 @@ export const metadata: Metadata = {
     title: TITLE,
     description: DESCRIPTION,
     images: ["/og-image.png"],
+  },
+  icons: {
+    icon: [
+      { url: "/icon-light-32x32.png", media: "(prefers-color-scheme: light)" },
+      { url: "/icon-dark-32x32.png", media: "(prefers-color-scheme: dark)" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
+    apple: "/apple-icon.png",
   },
   other: {
     "apple-mobile-web-app-title": SITE_NAME,
@@ -92,7 +103,7 @@ export default function RootLayout({
     <html lang="en" className="bg-white">
       <body className={`${inter.variable} font-sans antialiased`}>
         {children}
-        <Analytics />
+        {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
     </html>
   )
