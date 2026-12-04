@@ -13,7 +13,7 @@ const SITE_URL = "https://www.alodiscounts.com"
 const SITE_NAME = "Alo Discounts"
 const TITLE = "The Alo Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden discount codes on Cyber Monday sweatpants, cozy layers, and Christmas gifts this holiday season. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Discover how shoppers are unlocking hidden discount codes on sweatpants, cozy layers, yoga gear, and Christmas gifts this season. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -25,11 +25,11 @@ export const metadata: Metadata = {
     "Alo Yoga promo code",
     "Alo Yoga discounts",
     "Alo Yoga deals",
-    "Alo Cyber Monday deals",
-    "Alo Cyber Monday sale",
+    "Alo Christmas deals",
+    "Alo Christmas sale",
     "Alo Christmas gifts",
     "Alo holiday sale",
-    "Cyber Monday sweatpants deals",
+    "Alo sweatpants discount code",
     "cozy winter layers deals",
     "yoga gift sets",
     "stocking stuffers and wellness gifts",
