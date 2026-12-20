@@ -1,9 +1,9 @@
-import AloRewardLander from "@/components/alo-lander"
+import AloLander from "@/components/target-lander"
 
 export default function Home() {
   return (
     <main>
-      <AloRewardLander />
+      <AloLander />
     </main>
   )
 }
