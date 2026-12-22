@@ -14,8 +14,8 @@ const MUTED = "#475569"
 
 const STEPS = [
   {
-    t: "Click claim my gift card",
-    d: "Start your application — it takes seconds.",
+    t: "Click claim my discounts",
+    d: "Start unlocking your discounts.",
     icon: "M9 9l10.5 3.5-4.5 2-2 4.5L9 9z M4 4l1.5 1.5 M4 9h2 M9 4v2",
   },
   { t: "Enter your email", d: "Quick 30-second signup process.", icon: "M3 7l9 6 9-6 M3.5 5.5h17v13h-17z" },
@@ -30,8 +30,8 @@ const STEPS = [
     icon: "M3 10h18v9a2 2 0 01-2 2H5a2 2 0 01-2-2v-9z M12 10v11 M3 14h18 M12 10c-2.5 0-4-1.2-4-2.8C8 5.5 10 5 12 7c2-2 4-1.5 4 .2 0 1.6-1.5 2.8-4 2.8z",
   },
   {
-    t: "Receive your $500 gift card",
-    d: "Delivered straight to your inbox — just in time for Christmas.",
+    t: "Receive your discounts",
+    d: "Delivered straight to your inbox.",
     icon: "M8 21h8 M12 17v4 M7 4h10v5a5 5 0 01-10 0V4z M7 6H4v1a4 4 0 004 4 M17 6h3v1a4 4 0 01-4 4",
   },
 ]
@@ -66,19 +66,19 @@ const FAQS = [
   },
   {
     q: "How many deals do I need to complete?",
-    a: "Complete 4-5 deals to receive your $500 gift card. The more deals you complete, the faster you can receive your gift card.",
+    a: "Complete 4-5 deals to receive your discounts. The more deals you complete, the faster you can receive your discounts.",
   },
   {
     q: "How long do they take?",
     a: "Typically 10-20 minutes per deal. Most users complete all required deals within a few hours spread across a day or two.",
   },
   {
-    q: "When will I receive my gift card?",
-    a: "Once all required deals are verified as complete, your gift card will be delivered to you via email.",
+    q: "When will I receive my discounts?",
+    a: "Once all required deals are verified as complete, your discounts will be delivered to you via email.",
   },
   {
-    q: "Where can I use my Alo gift card?",
-    a: "You can use your Alo gift card at Alo stores or online at AloYoga.com.",
+    q: "Where can I use my Alo discounts?",
+    a: "You can use your Alo discounts at Alo stores or online at AloYoga.com.",
   },
 ]
 
@@ -276,21 +276,14 @@ export default function AloLander() {
                 </svg>
               </span>
               <span className="text-xs font-black tracking-[0.14em]" style={{ color: BLACK }}>
-                EXCLUSIVE GIFT CARD
+                EXCLUSIVE DISCOUNTS
               </span>
             </span>
-            <img
-              src="/images/alo-gift-card.png"
-              alt="Alo $500 gift card with a black ribbon and bow"
-              width={232}
-              height={146}
-              className="mx-auto mt-2 aspect-[86/54] w-[232px] max-w-[82%] rounded-lg object-cover object-center drop-shadow-md"
-            />
             <h1 className="mt-2">
               <svg
                 viewBox="0 0 360 62"
                 role="img"
-                aria-label="Follow the steps below to receive your $500 gift card"
+                aria-label="The Alo Discounts They Don't Advertise"
                 className="mx-auto block h-auto w-full max-w-[360px]"
               >
                 <text
@@ -300,7 +293,7 @@ export default function AloLander() {
                   fill={INK}
                   style={{ fontFamily: "Inter, sans-serif", fontSize: 21, fontWeight: 900 }}
                 >
-                  Follow the steps below
+                  The Alo Discounts
                 </text>
                 <text
                   x="50%"
@@ -309,18 +302,18 @@ export default function AloLander() {
                   fill={INK}
                   style={{ fontFamily: "Inter, sans-serif", fontSize: 21, fontWeight: 900 }}
                 >
-                  to receive your $500 gift card
+                  They Don't Advertise
                 </text>
               </svg>
             </h1>
             <p className="mt-2 text-[13.5px] font-medium text-slate-500 leading-[1.48] text-center max-w-[350px] mx-auto">
-              Complete each step to qualify. Verification is required before your $500 gift card is issued.
+              Discover how shoppers are unlocking hidden discounts on leggings, sports bras, tops, accessories and more.
             </p>
           </div>
         </div>
       </section>
 
-      {/* ── FIVE STEPS — THE PATH TO YOUR GIFT CARD ─────── */}
+      {/* ── FIVE STEPS — THE PATH TO YOUR DISCOUNTS ─────── */}
       <section className="relative overflow-hidden bg-white">
         <div className="relative mx-auto max-w-5xl px-6 pt-1">
           {/* Timeline */}
@@ -337,10 +330,10 @@ export default function AloLander() {
 
           <div className="mt-3 flex flex-col items-center gap-3 text-center">
             <CTAButton dark large>
-              Claim My Gift Card
+              Claim My Discounts
             </CTAButton>
             <p className="max-w-sm text-pretty text-[10px] font-medium leading-snug" style={{ color: MUTED }}>
-              Complete 4-5 deals fully to unlock your $500 gift card. Ensure every task is completed until the very end.
+              Complete 4-5 deals fully to unlock your discounts. Ensure every task is completed until the very end.
             </p>
             <div className="flex flex-col items-center gap-2">
               <div className="flex -space-x-2">
@@ -361,7 +354,7 @@ export default function AloLander() {
                 ))}
               </div>
               <p className="max-w-[16rem] text-pretty text-[10px] font-medium leading-snug" style={{ color: MUTED }}>
-                Join 12,000+ shoppers who&apos;ve already claimed their $500 gift card
+                Join 12,000+ shoppers who&apos;ve already claimed their discounts
               </p>
             </div>
           </div>
@@ -402,18 +395,18 @@ export default function AloLander() {
         </section>
       </section>
 
-      {/* ── WHAT YOUR GIFT CARD COVERS ─────────��────────── */}
+      {/* ── WHAT YOUR DISCOUNTS COVERS ─────────��────────── */}
       <section style={{ backgroundColor: "#FFFFFF" }}>
         <div className="mx-auto max-w-6xl px-6 py-5 md:py-8 text-center">
           <div>
             <div className="text-sm font-black uppercase tracking-[1.5px]" style={{ color: BLACK }}>
-              Holiday savings
+              Unlock Savings
             </div>
             <h2 className="mt-1.5">
               <svg
                 viewBox="0 0 360 62"
                 role="img"
-                aria-label="What You Can Do With Your $500 Gift Card This Holiday Season"
+                aria-label="What You Can Do With Your Discounts"
                 className="mx-auto block h-auto w-full max-w-[360px]"
               >
                 <text
@@ -423,7 +416,7 @@ export default function AloLander() {
                   fill={INK}
                   style={{ fontFamily: "Inter, sans-serif", fontSize: 21, fontWeight: 900 }}
                 >
-                  What You Can Do With Your $500
+                  What You Can Do With
                 </text>
                 <text
                   x="50%"
@@ -432,7 +425,7 @@ export default function AloLander() {
                   fill={INK}
                   style={{ fontFamily: "Inter, sans-serif", fontSize: 21, fontWeight: 900 }}
                 >
-                  Gift Card This Holiday Season
+                  Your Discounts
                 </text>
               </svg>
             </h2>
@@ -556,7 +549,7 @@ export default function AloLander() {
       {/* ── FINALE — APPLY ──────────────────────────────── */}
       <section className="bg-white">
         <div className="mx-auto max-w-4xl px-6 pt-1 pb-5 text-center md:pb-6">
-          <CTAButton large>Claim My Gift Card</CTAButton>
+          <CTAButton large>Claim My Discounts</CTAButton>
         </div>
       </section>
     </div>

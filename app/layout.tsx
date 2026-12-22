@@ -10,31 +10,17 @@ const inter = Inter({
 })
 
 const SITE_URL = "https://www.alodiscounts.com"
-const SITE_NAME = "Alo $500 Gift Card"
-const TITLE = "Alo Gift Card"
+const SITE_NAME = "Alo Discounts"
+const TITLE = "Alo Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Follow the steps below to receive your $500 gift card. Complete each step to qualify. Verification is required before your $500 gift card is issued."
+  "Discover how shoppers are unlocking hidden discounts on leggings, sports bras, tops, accessories and more."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: TITLE,
   description: DESCRIPTION,
   applicationName: SITE_NAME,
-  keywords: [
-    "Alo $500 gift card",
-    "Alo gift card",
-    "Alo promo code",
-    "Alo deals",
-    "Alo $500 gift card program",
-    "Alo holiday savings",
-    "leggings",
-    "sports bras",
-    "tops",
-    "accessories",
-    "athleisure",
-    "yoga",
-    "holiday shopping deals",
-  ],
+  keywords: ["Alo discounts", "Alo deals", "Alo discount program", "Alo savings", "leggings", "sports bras", "tops", "accessories", "athleisure", "yoga", "shopping deals"],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
   publisher: SITE_NAME,
@@ -60,20 +46,11 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: SITE_NAME,
     locale: "en_US",
-    images: [
-      {
-        url: "/images/alo-gift-card.png",
-        width: 1168,
-        height: 880,
-        alt: "Alo $500 gift card with a black ribbon and bow",
-      },
-    ],
   },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     title: TITLE,
     description: DESCRIPTION,
-    images: ["/images/alo-gift-card.png"],
   },
   icons: {
     icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
